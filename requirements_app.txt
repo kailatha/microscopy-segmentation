@@ -1,0 +1,13 @@
+# Dependensi aplikasi demo MuViT (app.py, NiceGUI)
+nicegui>=4.1
+torch>=2.1
+muvit
+x-transformers
+einops
+numpy
+tifffile
+scikit-image
+scipy
+matplotlib
+pandas
+Pillow
